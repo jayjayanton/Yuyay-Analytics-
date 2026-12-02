@@ -1,9 +1,9 @@
-# Meridian Insights website redirects
+# Andes Applied Research website redirects
 
 The consultancy website and its current source are at the following addresses.
 
-- [Meridian Insights](https://jayjayanton.github.io/Meridian-Insights/)
-- [Digital development projects](https://jayjayanton.github.io/Meridian-Insights/#digital)
-- [Current source repository](https://github.com/jayjayanton/Meridian-Insights)
+- [Andes Applied Research](https://jayjayanton.github.io/Andes-Applied-Research/)
+- [Digital development projects](https://jayjayanton.github.io/Andes-Applied-Research/#digital)
+- [Current source repository](https://github.com/jayjayanton/Andes-Applied-Research)
 
-This repository keeps previously shared website pages and downloads accessible. Pages forward to the corresponding address, preserving the selected language and section bookmark in browsers with JavaScript. Maintain the website in the Meridian-Insights repository.
+This repository keeps previously shared website pages and downloads accessible. Pages forward to the corresponding address, preserving the selected language and section bookmark in browsers with JavaScript. Maintain the website in the Andes-Applied-Research repository.
